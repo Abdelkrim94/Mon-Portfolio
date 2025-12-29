@@ -165,3 +165,84 @@ nav a:hover {
     50% { transform: translate(30px, 50px); }
     100% { transform: translate(0, 0); }
 }
+/* ========================   SECTION À PROPOS   ======================== */
+.section-padding {
+    padding: 100px 20px;
+}
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 60px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    position: relative;
+    font-family: var(--font-titre);
+}
+/* Petite barre néon sous le titre */
+.section-title::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 3px;
+    background: var(--primary);
+    margin: 10px auto 0;
+    box-shadow: 0 0 10px var(--primary);
+}
+
+.holo-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 40px; border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    transition: 0.5s;
+}
+.holo-card:hover {
+    border-color: var(--secondary);
+    box-shadow: 0 0 30px rgba(189, 0, 255, 0.2);
+}
+
+.profil-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.photo-ronde {
+    width: 280px; height: 280px; object-fit: cover;
+    border-radius: 20px; /* Carré arrondi */
+    border: 3px solid var(--primary);
+    box-shadow: 0 0 20px var(--primary);
+    transition: 0.3s;
+}
+
+.texte-profil {
+    flex: 1;
+}
+.texte-profil h3 {
+    font-size: 2rem;
+    color: var(--secondary);
+    margin-bottom: 20px;
+    font-family: var(--font-titre);
+}
+.texte-profil p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.holo-line {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--text-white), transparent);
+    margin: 20px 0;
+}
+.signature {
+    font-family: monospace;
+    color: var(--primary);
+    letter-spacing: 2px;
+    text-align: right;
+}
