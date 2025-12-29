@@ -290,3 +290,47 @@ nav a:hover {
 @keyframes loadBar {
     from { width: 0; }
 }
+/* ========================    SECTION PROJETS   ======================== */
+.grid {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: linear-gradient(145deg, rgba(255,255,255,0.05), rgba(255,255,255,0.01));
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 15px;
+    width: 300px;
+    padding: 30px;
+    transition: 0.4s;
+    position: relative;
+    top: 0;
+}
+
+/* Effet Hover obligatoire (La carte monte) */
+.card:hover {
+    top: -10px;
+    background: rgba(255,255,255,0.08);
+    border-color: var(--primary);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.card h3 { color: var(--primary);
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+    font-family: var(--font-titre);
+}
+.card p {
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+.card a {
+    color: var(--text-white);
+    text-decoration: none;
+    font-weight: bold;
+}
+.card a:hover {
+    color: var(--secondary);
+}
